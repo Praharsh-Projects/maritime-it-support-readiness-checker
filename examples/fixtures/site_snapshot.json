@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "site_name": "North Quay Office and Demo Vessel",
+  "captured_at": "2026-08-05T09:00:00Z",
+  "vlans": [
+    {"vlan_id": 10, "name": "office-users", "cidr": "10.20.10.0/24"},
+    {"vlan_id": 20, "name": "office-servers", "cidr": "10.20.20.0/24"},
+    {"vlan_id": 40, "name": "vessel-operations", "cidr": "10.30.40.0/24"}
+  ],
+  "endpoints": [
+    {
+      "asset_id": "END-001",
+      "hostname": "OPS-LAPTOP-01",
+      "device_type": "laptop",
+      "location": "Stockholm office",
+      "platform": "windows",
+      "os_name": "Windows 11 Pro 23H2",
+      "os_build": "22631.4890",
+      "patch_age_days": 12,
+      "reboot_pending": false,
+      "defender_enabled": true,
+      "defender_signature_age_hours": 8,
+      "bitlocker_protection": "on",
+      "disk_free_percent": 42.5,
+      "network": {
+        "ipv4": "10.20.10.21",
+        "prefix_length": 24,
+        "gateway": "10.20.10.1",
+        "dns_servers": ["10.20.20.10", "1.1.1.1"],
+        "vlan_id": 10
+      }
+    },
+    {
+      "asset_id": "END-002",
+      "hostname": "FIN-LAPTOP-02",
+      "device_type": "laptop",
+      "location": "Stockholm office",
+      "platform": "windows",
+      "os_name": "Windows 11 Pro 23H2",
+      "os_build": "22631.4169",
+      "patch_age_days": 45,
+      "reboot_pending": true,
+      "defender_enabled": true,
+      "defender_signature_age_hours": 70,
+      "bitlocker_protection": "off",
+      "disk_free_percent": 11.0,
+      "network": {
+        "ipv4": "10.20.10.22",
+        "prefix_length": 24,
+        "gateway": "10.20.10.1",
+        "dns_servers": ["10.20.20.10"],
+        "vlan_id": 10
+      }
+    },
+    {
+      "asset_id": "END-003",
+      "hostname": "VESSEL-OPS-01",
+      "device_type": "workstation",
+      "location": "Demo vessel bridge",
+      "platform": "windows",
+      "os_name": "Windows 11 IoT Enterprise",
+      "os_build": "22631.4890",
+      "patch_age_days": 20,
+      "reboot_pending": false,
+      "defender_enabled": true,
+      "defender_signature_age_hours": 12,
+      "bitlocker_protection": "not_applicable",
+      "disk_free_percent": 37.0,
+      "network": {
+        "ipv4": "10.30.40.31",
+        "prefix_length": 24,
+        "gateway": "10.30.40.1",
+        "dns_servers": ["10.20.20.10"],
+        "vlan_id": 40
+      }
+    }
+  ],
+  "printers": [
+    {
+      "asset_id": "PRN-001",
+      "name": "Operations multifunction printer",
+      "location": "Stockholm office",
+      "status": "offline",
+      "queue_depth": 17,
+      "driver_present": false,
+      "network": {
+        "ipv4": "10.20.10.22",
+        "prefix_length": 24,
+        "gateway": "10.20.10.1",
+        "dns_servers": ["10.20.20.10"],
+        "vlan_id": 10
+      }
+    }
+  ],
+  "network_devices": [
+    {
+      "asset_id": "NET-001",
+      "name": "Office edge firewall",
+      "location": "Stockholm office rack",
+      "device_type": "firewall",
+      "firmware_age_days": 410,
+      "configuration_backup_age_days": 40,
+      "network": {
+        "ipv4": "10.20.10.1",
+        "prefix_length": 24,
+        "gateway": "10.20.10.254",
+        "dns_servers": ["1.1.1.1"],
+        "vlan_id": 10
+      }
+    },
+    {
+      "asset_id": "NET-002",
+      "name": "Vessel operations switch",
+      "location": "Demo vessel equipment room",
+      "device_type": "switch",
+      "firmware_age_days": 100,
+      "configuration_backup_age_days": 10,
+      "network": {
+        "ipv4": "10.30.40.2",
+        "prefix_length": 24,
+        "gateway": "10.30.40.1",
+        "dns_servers": ["10.20.20.10"],
+        "vlan_id": 40
+      }
+    }
+  ],
+  "servers": [
+    {
+      "asset_id": "SRV-001",
+      "hostname": "IDENTITY-SYNC-01",
+      "location": "Stockholm office rack",
+      "platform": "windows_server",
+      "critical_services": {"directory_sync": false, "monitoring_agent": true},
+      "backup_last_success_hours": 30,
+      "backup_rpo_hours": 24,
+      "restore_test_age_days": 220,
+      "network": {
+        "ipv4": "10.20.20.10",
+        "prefix_length": 24,
+        "gateway": "10.20.20.1",
+        "dns_servers": ["10.20.20.10", "1.1.1.1"],
+        "vlan_id": 20
+      }
+    }
+  ]
+}

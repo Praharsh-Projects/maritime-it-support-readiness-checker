@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "tenant_label": "contoso-maritime-learning-tenant",
+  "captured_at": "2026-08-05T09:05:00Z",
+  "users": [
+    {
+      "user_id": "USR-001",
+      "display_name": "Anna Operations",
+      "user_principal_name": "anna.operations@contoso.example",
+      "account_enabled": true,
+      "employment_state": "active",
+      "usage_location": "SE",
+      "assigned_licenses": ["M365_BUSINESS_PREMIUM"],
+      "expected_licenses": ["M365_BUSINESS_PREMIUM"],
+      "license_assignment_states": [
+        {"sku_id": "M365_BUSINESS_PREMIUM", "source": "group", "state": "Active"}
+      ],
+      "mfa_registered": true,
+      "mfa_required": true
+    },
+    {
+      "user_id": "USR-002",
+      "display_name": "Leo Finance",
+      "user_principal_name": "leo.finance@contoso.example",
+      "account_enabled": true,
+      "employment_state": "active",
+      "usage_location": null,
+      "assigned_licenses": ["OFFICE_365_E1"],
+      "expected_licenses": ["M365_BUSINESS_PREMIUM"],
+      "license_assignment_states": [
+        {"sku_id": "OFFICE_365_E1", "source": "direct", "state": "ActiveWithError"}
+      ],
+      "mfa_registered": false,
+      "mfa_required": true
+    },
+    {
+      "user_id": "USR-003",
+      "display_name": "Former Contractor",
+      "user_principal_name": "former.contractor@contoso.example",
+      "account_enabled": true,
+      "employment_state": "leaver",
+      "usage_location": "SE",
+      "assigned_licenses": ["OFFICE_365_E1"],
+      "expected_licenses": [],
+      "license_assignment_states": [
+        {"sku_id": "OFFICE_365_E1", "source": "direct", "state": "Active"}
+      ],
+      "mfa_registered": false,
+      "mfa_required": false
+    }
+  ]
+}

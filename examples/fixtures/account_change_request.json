@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "ticket_id": "IT-2042",
+  "change_type": "leaver",
+  "user_principal_name": "former.contractor@contoso.example",
+  "requested_by": "synthetic.hr@contoso.example",
+  "approved_by": null,
+  "justification": "Synthetic leaver workflow exercise",
+  "add_licenses": [],
+  "remove_licenses": ["OFFICE_365_E1"],
+  "target_groups": [],
+  "disable_account": true
+}
